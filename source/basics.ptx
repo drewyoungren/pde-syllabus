@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<section xml:id="intro">
+  <title>Basic Info</title>
+  <subsection xml:id="course-staff"><title>Course Staff</title>
+    <tabular>
+      <row header="yes"><cell>Name</cell><cell>Contact</cell><cell>Office Hours</cell></row>
+      <row><cell>Drew Youngren</cell><cell><url href="mailto:dcy2@columbia.edu" visual="dcy2@columbia.edu"/></cell><cell>To be announced</cell></row>
+    </tabular>
+    <p>Teaching assistants and their office hours: to be announced.</p>
+  </subsection>
+  <subsection xml:id="lectures"><title>Lectures</title>
+    <table><title>Lecture Meetings</title><tabular>
+      <row header="yes"><cell>Days</cell><cell>Time</cell><cell>Location</cell></row>
+      <row><cell>Monday and Wednesday</cell><cell>2:40 p.m.–3:55 p.m.</cell><cell>To be announced</cell></row>
+    </tabular></table>
+    <p>The first course meeting is Wednesday, January 20; the last is Monday, May 3, 2027.</p>
+  </subsection>
+  <subsection xml:id="textbook"><title>Textbook</title>
+    <p>Richard Haberman, <em>Applied Partial Differential Equations with Fourier Series and Boundary Value Problems</em>, fifth edition, Pearson, 2013. All chapter and section numbers in the schedule refer to this edition.</p>
+  </subsection>
+  <subsection xml:id="preparation"><title>Expected Preparation</title>
+    <p>Working knowledge of multivariable calculus, ordinary differential equations, and basic linear algebra, especially eigenvalues and eigenvectors, will be used throughout. Official prerequisite requirements should be checked in the course listing.</p>
+  </subsection>
+  <subsection xml:id="platforms"><title>Platforms</title>
+    <p><url href="https://courseworks2.columbia.edu/">CourseWorks</url> will hold course announcements, assignments, and confirmed assessment details. Submission and discussion platforms will be announced before the semester begins.</p>
+  </subsection>
+</section>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<section xml:id="policies"><title>Course Policies</title>
+  <introduction><p>This section is a draft. Detailed policies will be finalized before the course begins.</p></introduction>
+  <subsection xml:id="collaboration"><title>Collaboration and Attribution</title>
+    <p>Proposed expectation: students may discuss problem-solving ideas, but submitted solutions should be written independently, explain the reasoning, and acknowledge collaborators and outside resources. Rules for computational and AI tools will be specified before the first assignment.</p>
+  </subsection>
+  <subsection xml:id="access"><title>Access and Accommodations</title>
+    <p>Accommodation arrangements and procedures will be communicated before the semester. Students are encouraged to contact the instructor early about access needs.</p>
+  </subsection>
+  <subsection xml:id="pending-policies"><title>Details to Be Finalized</title>
+    <p>Grade weights; homework submission, late-work, and dropped-score policies; exam materials and makeup procedures; regrade requests; attendance expectations; and required University policy language.</p>
+  </subsection>
+</section>

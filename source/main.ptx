@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <docinfo>
+    <directories external="../assets"/>
+    <document-id>youngren-APMAE3102Syllabus</document-id>
+  </docinfo>
+  <article xml:id="apmae3102syllabus">
+    <title>APMA E3102</title>
+    <subtitle>Syllabus - Spring 2027</subtitle>
+    <xi:include href="frontmatter.ptx"/>
+    <xi:include href="basics.ptx"/>
+    <xi:include href="content.ptx"/>
+    <xi:include href="schedule.ptx"/>
+    <xi:include href="policies.ptx"/>
+  </article>
+</pretext>

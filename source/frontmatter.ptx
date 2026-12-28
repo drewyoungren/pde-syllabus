@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<frontmatter>
+  <bibinfo><author>
+    <personname>Drew C Youngren</personname>
+    <affiliation>
+      <department>Applied Physics &amp; Applied Mathematics</department>
+      <institution>Columbia University</institution>
+    </affiliation>
+  </author></bibinfo>
+  <titlepage><titlepage-items/></titlepage>
+  <abstract><p>
+    APMA E3102: Applied Mathematics II: Partial Differential Equations.
+    Draft syllabus for Spring 2027; the topic sequence and assessment plan are proposed.
+  </p></abstract>
+</frontmatter>

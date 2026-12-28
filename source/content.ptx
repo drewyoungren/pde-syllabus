@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<section xml:id="course-content">
+  <title>Course Content</title>
+  <subsection xml:id="description"><title>Course Description</title>
+    <p>An introduction to partial differential equations arising in applied mathematics, science, and engineering. Conservation laws motivate the heat, wave, and Laplace equations. Separation of variables, Fourier series, and Sturm–Liouville theory provide a common framework for boundary value problems. Later topics include higher-dimensional problems, forcing, Green's functions, Fourier transforms, and characteristics.</p>
+  </subsection>
+  <subsection xml:id="learning-goals"><title>Learning Goals</title>
+    <ul>
+      <li><p>Formulate PDE models and interpret initial and boundary conditions.</p></li>
+      <li><p>Solve heat, wave, and potential problems using separation of variables and orthogonal expansions.</p></li>
+      <li><p>Use eigenvalues and eigenfunctions to explain decay, oscillation, and spatial modes.</p></li>
+      <li><p>Choose between eigenfunction expansions, Green's functions, transforms, and characteristics for a given problem.</p></li>
+      <li><p>Assess solutions using physical interpretation, limiting behavior, uniqueness, and qualitative principles.</p></li>
+    </ul>
+  </subsection>
+  <subsection xml:id="assessment"><title>Assessment</title>
+    <p><em>Proposed plan:</em> weekly problem sets, one in-class midterm, and a cumulative final examination. Grade weights, homework deadlines, and exam rules remain to be determined.</p>
+    <paragraphs><title>Problem Sets</title><p>Problems will primarily accompany the assigned Haberman readings. The problem list, submission instructions, and due dates will be posted on CourseWorks.</p></paragraphs>
+    <paragraphs><title>Midterm Examination</title><p>Wednesday, March 10, 2027, during the regular class period, 2:40 p.m.–3:55 p.m. Proposed coverage: Lectures 1–13, through Fourier series, the one-dimensional wave equation, and Sturm–Liouville theory. The final coverage statement will be announced in advance.</p></paragraphs>
+    <paragraphs><title>Final Examination</title><p>A cumulative final is proposed during the University's May 7–14 examination period. The exact date, time, and location will be announced after the Registrar assigns them.</p></paragraphs>
+  </subsection>
+</section>
